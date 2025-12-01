@@ -30,7 +30,8 @@ def get_advent_data(day: int, year: int = None) -> str:
         filename.write_text(data)
             
         print(f"Successfully downloaded data to {filename}")
-        return data
+        print(f"Here is a preview to visualise the structure:")
+        return data[:20]
         
     except Exception as e:
         print(f"Error downloading data: {e}", file=sys.stderr)
